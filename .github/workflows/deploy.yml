@@ -39,6 +39,7 @@ jobs:
 
           timeout: 180000
           dry-run: false
+          log-level: verbose
 
           exclude: |
             **/.git*
