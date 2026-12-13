@@ -38,7 +38,7 @@ jobs:
           server-dir: ./
 
           timeout: 180000
-          dry-run: true
+          dry-run: false
 
           exclude: |
             **/.git*
